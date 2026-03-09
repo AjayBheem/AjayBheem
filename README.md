@@ -1,76 +1,103 @@
 # 👋 Hi, I'm **Ajay Bheemanaduni**
-
-### 🧑‍💻 Full-Stack Developer — React.js | Node.js | Django | SQL  
-📍 India · 📧 **ajayk37790@gmail.com** · 🔗 **linkedin.com/in/ajay-bheemanaduni-057739246**
+### ☕ Full Stack Java Developer — Spring Boot | Angular | Microservices | AWS  
+📍 India · 📧 **ajayk37790@gmail.com** · 📞 **6304833721**
 
 ---
 
-## 🔥 GitHub Stats & Badges
+## 🔥 Tech Badges
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AjayBheem&label=Profile%20Views&color=blue&style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
 ---
 
-# 🚀 Featured Projects (Pinned)
+## 💫 About Me
 
-<p align="center">
+I'm a passionate **Full Stack Java Developer** who loves building reliable, scalable, and maintainable applications.
 
-<a href="https://github.com/AjayBheem/exam-hall-distribution-system">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AjayBheem&repo=exam-hall-distribution-system&theme=tokyonight" />
-</a>
-
-<a href="https://github.com/AjayBheem/fullstack-todo-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AjayBheem&repo=fullstack-todo-app&theme=tokyonight" />
-</a>
-
-<a href="https://github.com/AjayBheem/nxt-trendz-cart-features">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AjayBheem&repo=nxt-trendz-cart-features&theme=tokyonight" />
-</a>
-
-</p>
+- 🔧 Hands-on with **Core Java, Spring Boot, JDBC, SQL**, and frontend technologies like **Angular, HTML5, CSS3**
+- ☁️ Experience with **cloud-native microservices**, Docker, Kubernetes, and AWS infrastructure
+- 🏗️ Strong advocate of **clean code, layered architecture, and proper design patterns**
+- 🧠 Regularly practice **Data Structures & Algorithms** to sharpen problem-solving skills
+- 🚀 Motivated to contribute to enterprise-level applications and collaborative development environments
 
 ---
 
-# 💫 About Me
+## 🚀 Featured Projects
 
-I’m a passionate **Full-Stack Developer** who loves building scalable, clean, real-world applications with modern tools.  
-I enjoy working on full-stack systems — **from responsive UI to database architecture and backend logic**.
+### 🔐 P1 — RevPassword Manager
+> A secure console-based application for storing and managing passwords with encryption.
 
-✔ Built multiple large-scale full-stack apps  
-✔ Strong understanding of React, Express, Django, SQL  
-✔ Experience generating PDF/Excel reports using **ReportLab & OpenPyXL**  
-✔ Completed MERN full-stack track with hands-on project building  
+- Built with **Java, MySQL, JDBC**
+- Master password authentication, random password generator, CRUD vault management
+- OTP verification for sensitive operations, security questions for account recovery
+- Layered architecture (Controller → Service → DAO), logging via **Log4J**, tested with **JUnit**
 
 ---
 
-# 🧰 Tech Stack
+### 🌐 P2 — RevConnect (Monolithic)
+> Full-stack social media web application for personal users, businesses, and creators.
+
+- **Backend:** Spring Boot REST APIs with **JWT authentication**, role-based access control
+- **Frontend:** Angular with modular components, responsive design
+- Features: post feeds, likes/comments, connection requests, follows, real-time notifications
+- Built with **Java, Spring Boot, Angular, TypeScript, MySQL, Maven, JUnit4, Log4J**
+
+---
+
+### ☁️ P3 — RevConnect Microservices Modernization
+> End-to-end transformation of the RevConnect monolith into a cloud-native microservices system.
+
+**Phase 1 — Containerization & AWS Deployment**
+- Dockerized Spring Boot & Angular using multi-stage builds
+- Deployed on **AWS EC2 Auto Scaling Groups** behind an Application Load Balancer
+- Database migrated to **AWS RDS MySQL** (Multi-AZ)
+- Full **CI/CD pipeline with Jenkins**: Git → Maven build → JUnit/Mockito → SonarQube → Docker → ECR → EC2
+
+**Phase 2 — Microservices & Kubernetes**
+- Refactored into domain-driven services: User, Post, Feed, Interaction, Connection, Notification
+- **Spring Cloud** stack: API Gateway, Eureka, Config Server, OpenFeign
+- Centralized logging with **ELK Stack**, monitoring with **Prometheus + Grafana**
+- Orchestrated on **Kubernetes (Minikube)** with HPA, Ingress, ConfigMaps, and Secrets
+
+**Tech Stack:** Java 17 · Spring Boot 3 · Spring Cloud · Angular · Docker · Kubernetes · Jenkins · AWS · MySQL · ELK · Prometheus · Grafana · Resilience4j
+
+---
+
+## 🧰 Tech Stack
+
+### **Languages**
+Java · JavaScript · TypeScript
 
 ### **Frontend**
-React.js • Context API • Hooks • React Router • HTML5 • CSS3 • Responsive UI
+Angular · HTML5 · CSS3 · Bootstrap
 
 ### **Backend**
-Node.js • Express.js • Django • Flask • REST APIs
+Spring Boot · Spring Core · Spring Data JPA · REST APIs
 
 ### **Databases**
-MySQL • SQLite • SQLAlchemy
+MySQL · SQL Server
 
-### **Tools**
-Git • GitHub • VS Code • npm • Pandas • ReportLab • OpenPyXL
+### **DevOps & Cloud**
+Docker · Kubernetes · AWS (EC2, RDS, S3, ECR, ALB, Secrets Manager) · Jenkins · Git · GitHub
+
+### **Architecture**
+Microservices · REST API Design · ORM · Maven · JSON
+
+### **Testing & Tools**
+JUnit · Mockito · Postman · Swagger · Log4J · SonarQube
 
 ---
 
-# 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=AjayBheem&show_icons=true&theme=tokyonight" />
@@ -79,24 +106,15 @@ Git • GitHub • VS Code • npm • Pandas • ReportLab • OpenPyXL
 
 ---
 
-# 🏆 Achievements
+## 🎓 Education
 
-- Solved **188+** LeetCode problems in Python  
-- 50-day LeetCode streak  
-- 5-star: **Python**, **SQL**, **Problem Solving** on HackerRank  
-- Built 10+ projects during NxtWave full-stack program  
-
----
-
-# 🎓 Education
-
-**B.Tech — Computer Science Engineering (2020–2024)**  
+**B.Tech — Computer Science & Engineering (2020–2024)**  
 Aditya Engineering College, Surampalem  
 CGPA: **8.26**
 
 ---
 
-# 📬 Connect With Me
+## 📬 Connect With Me
 
 <p align="left">
   <a href="mailto:ajayk37790@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -106,5 +124,4 @@ CGPA: **8.26**
 
 ---
 
-# ⭐ Fun Fact
-> I enjoy turning complex tasks into automated tools — from exam hall automation to full-stack dashboards!
+> ☕ *"Clean code, proper design, and maintainable architecture are the foundation of great software."*
